@@ -11,7 +11,7 @@ Add a dev dependency in `Cargo.toml`:
 
 ```toml
 [dev-dependencies]
-byteminus-laravel-query-budget = { git = "https://github.com/byteminus/laravel-query-budget", tag = "v0.1.0" }
+byteminus-laravel-query-budget = { git = "https://github.com/byteminus/laravel-query-budget", tag = "v1.0.0" }
 ```
 
 Register `QueryBudgetProvider` in your test app's `with_providers` callback, then
@@ -51,3 +51,6 @@ exclusively, and detached Tokio tasks are outside the originating capture.
 Run `cargo test --all-targets` to verify the SQLite integration.
 
 MIT license. A Byteminus community package.
+
+
+See the package documentation for Laravel Rust integration. This release documents compatibility with the Laravel Rust 0.2 API.
