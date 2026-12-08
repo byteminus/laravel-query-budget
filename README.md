@@ -11,7 +11,7 @@ Add a dev dependency in `Cargo.toml`:
 
 ```toml
 [dev-dependencies]
-byteminus-laravel-query-budget = { git = "https://github.com/byteminus/laravel-query-budget", tag = "v1.0.1" }
+byteminus-laravel-query-budget = { git = "https://github.com/byteminus/laravel-query-budget", tag = "v1.0.2" }
 ```
 
 The default feature enables SQLite. For PostgreSQL or MySQL, set
