@@ -1,0 +1,14 @@
+[package]
+name = "byteminus-laravel-query-budget"
+version = "0.1.0"
+edition = "2024"
+description = "Scoped SQL query budgets for Laravel Rust tests"
+license = "MIT"
+repository = "https://github.com/byteminus/laravel-query-budget"
+
+[dependencies]
+laravel = { package = "laravel-rust", version = "0.2", default-features = false, features = ["database"] }
+tokio = { version = "1", features = ["rt"] }
+
+[dev-dependencies]
+laravel = { package = "laravel-rust", version = "0.2", default-features = false, features = ["database-sqlite"] }
