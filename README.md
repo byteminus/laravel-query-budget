@@ -11,8 +11,12 @@ Add a dev dependency in `Cargo.toml`:
 
 ```toml
 [dev-dependencies]
-byteminus-laravel-query-budget = { git = "https://github.com/byteminus/laravel-query-budget", tag = "v1.0.0" }
+byteminus-laravel-query-budget = { git = "https://github.com/byteminus/laravel-query-budget", tag = "v1.0.1" }
 ```
+
+The default feature enables SQLite. For PostgreSQL or MySQL, set
+`default-features = false` and set `features` to `["postgres"]` or `["mysql"]`
+respectively. Laravel Rust 0.2 needs at least one database driver enabled.
 
 Register `QueryBudgetProvider` in your test app's `with_providers` callback, then
 wrap the operation you want to measure:
